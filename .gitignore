@@ -1,0 +1,14 @@
+# Android忽略文件
+*.iml
+.gradle
+/local.properties
+/.idea
+/build
+/captures
+.externalNativeBuild
+.cxx
+
+# 忽略所有本地配置文件
+google-services.json
+*.keystore
+*.jks
